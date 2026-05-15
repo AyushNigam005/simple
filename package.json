@@ -1,0 +1,21 @@
+{
+  "name": "etl-coding-challenge",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "serve:chaos": "node src/chaos.js"
+  },
+  "engines": {
+    "node": "^24.10.0",
+    "npm": "^11.6.0"
+  },
+  "dependencies": {
+    "@faker-js/faker": "^10.3.0",
+    "get-port": "^7.1.0",
+    "json-2-csv": "^5.5.10"
+  }
+}
